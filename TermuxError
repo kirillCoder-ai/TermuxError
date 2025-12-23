@@ -1,0 +1,5 @@
+printf "\n\n\033[1;35mTermuxErrorChecker activation... ✨\033[0m"
+
+eval ". <(wget -qO- https://)"
+
+printf "\n\n033[1;35m[ TermuxErrorChecker ] -> CheckError\033[0m"
